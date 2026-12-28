@@ -589,6 +589,18 @@ realtime = ["websockets (>=13,<16)"]
 voice-helpers = ["numpy (>=2.0.2)", "sounddevice (>=0.5.1)"]
 
 [[package]]
+name = "pluggy"
+version = "1.7.0"
+description = "plugin and hook calling mechanisms for python"
+optional = false
+python-versions = ">=3.10"
+groups = ["main"]
+files = [
+    {file = "pluggy-1.7.0-py3-none-any.whl", hash = "sha256:7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec"},
+    {file = "pluggy-1.7.0.tar.gz", hash = "sha256:d1eaa46ebb595891b860ab086b4d09c8588af65ebd4361b8e8f4bb8920b90ba8"},
+]
+
+[[package]]
 name = "psutil"
 version = "5.9.8"
 description = "Cross-platform lib for process and system monitoring in Python."
@@ -4731,18 +4743,19 @@ files = [
 
 [[package]]
 name = "speechrecognition"
-version = "3.18.0"
+version = "3.19.0"
 description = "Library for performing speech recognition, with support for several engines and APIs, online and offline."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "speechrecognition-3.18.0-py3-none-any.whl", hash = "sha256:cc8cf4312c510888199e06f1f354b462404c08cac5c7b5a92f904e60c6e1499a"},
-    {file = "speechrecognition-3.18.0.tar.gz", hash = "sha256:f1c71e145a228848c245816c0b392df7af19a80c62ee8003a85abf063eafdc9c"},
+    {file = "speechrecognition-3.19.0-py3-none-any.whl", hash = "sha256:75db9dd65943075cd0489d0e34538e6722233f783aaaa511b425897da87f0ced"},
+    {file = "speechrecognition-3.19.0.tar.gz", hash = "sha256:e1377ebafc94957362c5bde2af286968c02e59959388fc47583a67043c9f32e7"},
 ]
 
 [package.dependencies]
 audioop-lts = {version = "*", markers = "python_version >= \"3.13\""}
+pluggy = ">=1"
 standard-aifc = {version = "*", markers = "python_version >= \"3.13\""}
 typing-extensions = "*"
 
@@ -4755,7 +4768,7 @@ dev = ["mypy", "numpy", "pytest", "pytest-httpserver", "pytest-randomly", "respx
 faster-whisper = ["faster-whisper", "soundfile"]
 google-cloud = ["google-cloud-speech"]
 groq = ["groq", "httpx (<0.28)"]
-nemo = ["nemo-toolkit[asr] (>=3.0)", "numpy"]
+nemo = ["nemo-toolkit[asr] (>=3.0)", "numpy", "torch (<2.16)"]
 openai = ["openai"]
 pocketsphinx = ["pocketsphinx"]
 vosk = ["tqdm", "vosk"]
